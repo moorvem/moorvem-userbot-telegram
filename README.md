@@ -14,10 +14,9 @@
 
 </div>
 
-> Dibuat dari 0 dengan referensi pola [Ultroid](https://github.com/TeamUltroid/Ultroid):
-> plugin modular, help inline lewat bot assistant, dan bot assistant dengan
-> menu sendiri untuk mengatur otak userbot. Kode ditulis ulang original
-> untuk Moorvem Project — bukan salinan kode Ultroid.
+> Plugin modular, help inline lewat bot assistant, dan bot assistant dengan
+> menu sendiri untuk mengatur otak userbot. Kode ditulis original
+> untuk Moorvem Project.
 
 ## Fitur
 
@@ -25,7 +24,7 @@
   Status, AFK, Bahasa, Prefix, Plugin, Logo. Hanya master user dilayani.
 - **Help inline ringkas** — `.help` menampilkan 6 kategori saja:
   Utama, Grup, Media, Teks, Alat, Owner. Maksimal 12 tombol per halaman.
-- **83 plugin** hasil buat ulang dari referensi Ultroid: admin grup,
+- **83 plugin**: admin grup,
   antiflood, filter, notes, sticker, download/upload, YouTube, cuaca,
   QR code, PDF, converter, logo premium, dan lainnya.
 - **Bahasa & prefix** — Indonesia/English, prefix perintah bisa diganti
