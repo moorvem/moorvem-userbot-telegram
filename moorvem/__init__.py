@@ -3,8 +3,9 @@
 # info project). Profil akun/bot milik master user. Lihat LICENSE.
 """Moorvem Project userbot — dibuat dari 0, referensi pola Ultroid."""
 
-__version__ = "1.3.0"
+__version__ = "1.3.1"
 PROJECT = "Moorvem Project"
 COPYRIGHT = "© Moorvem Project"
 CHANNEL = "@moorvemdev"
 COPYRIGHT_LINE = f"{COPYRIGHT} • {CHANNEL}"
+GITHUB_URL = "https://github.com/moorvem/moorvem-userbot-telegram"

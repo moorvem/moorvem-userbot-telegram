@@ -9,6 +9,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
 [![Telethon](https://img.shields.io/badge/Telethon-1.44-blue)](https://docs.telethon.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-moorvem--userbot--telegram-181717)](https://github.com/moorvem/moorvem-userbot-telegram)
 [![Channel](https://img.shields.io/badge/Telegram-%40moorvemdev-2CA5E0)](https://t.me/moorvemdev)
 
 </div>
@@ -54,8 +55,8 @@
 ### 2. Clone & install
 
 ```bash
-git clone https://github.com/moorvem/moorvem-project.git
-cd moorvem-project
+git clone https://github.com/moorvem/moorvem-userbot-telegram.git
+cd moorvem-userbot-telegram
 python3 -m pip install -r requirements.txt
 ```
 

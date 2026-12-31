@@ -1,6 +1,6 @@
 # Copyright (c) 2026 Moorvem Project (@moorvemdev)
 """Info Moorvem Project dan copyright — Moorvem Project (referensi pola Ultroid, kode original)."""
-from moorvem import COPYRIGHT_LINE, PROJECT, __version__
+from moorvem import COPYRIGHT_LINE, GITHUB_URL, PROJECT, __version__
 from moorvem.helpers import esc
 
 
@@ -13,6 +13,7 @@ def register(registry, default_category):
             f"{ctx.t('online')}  •  <code>{ctx.app.uptime()}</code>",
             f"{ctx.t('master_profile')}  {esc(ctx.app.owner_label())}",
             f"{ctx.t('plugins')}  <code>{len(ctx.app.registry.plugins)}</code>",
+            f"GitHub  <a href=\"{GITHUB_URL}\">moorvem/moorvem-userbot-telegram</a>",
         ], footer=COPYRIGHT_LINE)
         logo = ctx.app.logo_path()
         if logo.exists():
@@ -49,6 +50,7 @@ def register(registry, default_category):
     async def copyright_cmd(ctx):
         await ctx.tree("© Copyright", [
             COPYRIGHT_LINE,
+            f"GitHub  <a href=\"{GITHUB_URL}\">moorvem/moorvem-userbot-telegram</a>",
             ctx.say("Tetap untuk semua deployer. Profil milik master user.",
                     "Fixed for every deployer. Profile belongs to the master user."),
         ])
