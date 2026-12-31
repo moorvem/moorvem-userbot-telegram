@@ -1,0 +1,6 @@
+telethon>=1.44,<1.45
+Pillow
+qrcode
+PyPDF2
+yt-dlp
+opencv-python-headless
